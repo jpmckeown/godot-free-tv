@@ -1,12 +1,12 @@
 extends Area2D
- 
+
+@onready var polygon_2d: Polygon2D = $Polygon2D
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+	rotation_degrees = randf_range(0.0, 360.0)
+	polygon_2d.color.s = 0.5
+	polygon_2d.color.h = randf()
 
 
 func _on_body_entered(body: Node2D) -> void:
