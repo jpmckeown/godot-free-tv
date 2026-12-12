@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ce4003yvutwo1"
+path="res://.godot/imported/pop.ogg-9137168fdec0f87322af474596f1844c.oggvorbisstr"
+
+[deps]
+
+source_file="res://12_IS_GINT - Audio Assets/AudioAssets/pop.ogg"
+dest_files=["res://.godot/imported/pop.ogg-9137168fdec0f87322af474596f1844c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

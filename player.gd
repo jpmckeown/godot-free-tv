@@ -2,6 +2,7 @@ extends Node2D
 
 @export var bullet_scene: PackedScene
 @onready var polygon_2d: Polygon2D = $Polygon2D
+@onready var audio_stream_player_2d: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -18,5 +19,6 @@ func _input(event: InputEvent) -> void:
 			add_child(bullet)
 			bullet.global_transform = global_transform
 			bullet.apply_central_impulse(global_transform.x * 500.0)
+			audio_stream_player_2d.play()
 			var tween = create_tween()
 			tween.tween_property(polygon_2d, "position", Vector2.ZERO, 0.2).from(Vector2(-32.0, 0.0))
