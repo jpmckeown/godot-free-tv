@@ -6,6 +6,8 @@ extends Area2D
 func _ready() -> void:
 	rotation_degrees = randf_range(0.0, 360.0)
 	polygon_2d.color = Color.from_hsv(randf(), 0.5, 1.0)
+	var tween = create_tween()
+	tween.tween_property(polygon_2d, "scale", Vector2.ONE, 0.5).from(Vector2(1.5, 1.5))
 
 
 func _on_body_entered(body: Node2D) -> void:
