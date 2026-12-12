@@ -1,11 +1,16 @@
 [gd_scene format=3 uid="uid://bffs0yqr2jdrx"]
 
+[ext_resource type="Script" uid="uid://c7ky5kl087emj" path="res://level.gd" id="1_oi3di"]
 [ext_resource type="PackedScene" uid="uid://ckudr8chj1kgo" path="res://player.tscn" id="1_vonw3"]
 [ext_resource type="PackedScene" uid="uid://2oqfqxx5b61g" path="res://enemy.tscn" id="2_oi3di"]
 
 [node name="Level" type="Node2D" unique_id=397551770]
+script = ExtResource("1_oi3di")
+enemy_scene = ExtResource("2_oi3di")
 
 [node name="Player" parent="." unique_id=64697709 instance=ExtResource("1_vonw3")]
 
-[node name="Enemy" parent="." unique_id=780785776 instance=ExtResource("2_oi3di")]
-position = Vector2(248, -192)
+[node name="Timer" type="Timer" parent="." unique_id=1160254837]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
