@@ -16,4 +16,4 @@ func _input(event: InputEvent) -> void:
 			var bullet = bullet_scene.instantiate()
 			add_child(bullet)
 			bullet.global_transform = global_transform
-			bullet.apply_central_impulse(global_transform.x * 200.0)
+			bullet.apply_central_impulse(global_transform.x * 400.0)

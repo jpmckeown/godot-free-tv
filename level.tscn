@@ -11,6 +11,7 @@ enemy_scene = ExtResource("2_oi3di")
 [node name="Player" parent="." unique_id=64697709 instance=ExtResource("1_vonw3")]
 
 [node name="Timer" type="Timer" parent="." unique_id=1160254837]
+wait_time = 2.0
 autostart = true
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

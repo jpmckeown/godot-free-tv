@@ -12,7 +12,7 @@ script = ExtResource("1_7k104")
 shape = SubResource("RectangleShape2D_vpnym")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=676943223]
-color = Color(0, 0, 0, 1)
+color = Color(0.95, 0.95, 0.95, 1)
 polygon = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
