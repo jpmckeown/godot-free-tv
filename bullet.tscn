@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://bd7olucnbmqy0" path="res://bullet.gd" id="1_v7oki"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_rkh8k"]
-radius = 20.0
 
 [node name="bullet" type="RigidBody2D" unique_id=200250613]
 top_level = true
@@ -14,10 +13,18 @@ script = ExtResource("1_v7oki")
 shape = SubResource("CircleShape2D_rkh8k")
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=1281046593]
-position = Vector2(16, 8)
+position = Vector2(8, 4)
+scale = Vector2(0.5, 0.5)
 polygon = PackedVector2Array(-16, -24, -8, -24, 0, -16, 0, 0, -8, 8, -16, 8)
 
 [node name="TrailPivot" type="Node2D" parent="." unique_id=265731844]
 
 [node name="Polygon2D" type="Polygon2D" parent="TrailPivot" unique_id=2028406870]
+scale = Vector2(0.5, 0.5)
 polygon = PackedVector2Array(0, -16, -32, 0, 0, 16)
+
+[node name="Timer" type="Timer" parent="." unique_id=2116964372]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
